@@ -1,5 +1,8 @@
 # # Explorando factores de comportamiento en NovaRetail+
 
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/imjesusgarcia/Student-Version-Project-NovaRetail/blob/main/S8_Student_Version_Project_NovaRetail_1.ipynb)
+
+
 ## Descripción
 
 Análisis exploratorio correlacional realizado para el equipo de **Crecimiento y Retención** de **NovaRetail+**, plataforma de comercio electrónico en Latinoamérica.
